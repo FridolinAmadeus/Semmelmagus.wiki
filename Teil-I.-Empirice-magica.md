@@ -3,7 +3,10 @@
 * Magiefeld, -fluss, -wellen
 * Zaubermatrizen, Magieresonanz
 * Ein Legolas ist das doppelte der deKoelln-Konstante wert
-* Magiepermeabilität
+* Magiepermeabilität (Bann des Eisens)
 * Magostatik, Magodynamik
 * Sphärologie, Quellen der Magie
 * Chaos, Unordnung, Entropie & Magieresistenz
+* Astrale Kraft, Energie
+* Basilius-Skala
+* Kritische Essenz
