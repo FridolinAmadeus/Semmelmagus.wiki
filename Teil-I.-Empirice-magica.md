@@ -2,7 +2,7 @@
 * deKoelln-Konstante
 * Magiefeld, -fluss, -wellen
 * Zaubermatrizen, Magieresonanz
-* Ein Legolas ist das doppelte der deKoelln-Konstante wert
+* Ein Legolas ist das doppelte der deKoelln-Konstante an Elfen wert
 * Magiepermeabilität (Bann des Eisens)
 * Magostatik, Magodynamik
 * Sphärologie, Quellen der Magie
