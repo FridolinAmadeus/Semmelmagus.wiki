@@ -6,3 +6,4 @@
 * Magiepermeabilität
 * Magostatik, Magodynamik
 * Sphärologie, Quellen der Magie
+* Chaos, Unordnung, Entropie & Magieresistenz
