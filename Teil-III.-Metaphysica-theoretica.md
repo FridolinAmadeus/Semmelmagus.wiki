@@ -9,3 +9,4 @@
 * Vereinheitlichte Kräftetheorie
 * Linsenräume -> Kristallomantie
 * Green-Funktion -> Elfenmagie
+* Elementarteilchen der Magie
