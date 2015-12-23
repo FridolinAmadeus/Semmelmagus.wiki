@@ -10,3 +10,4 @@
 * Astrale Kraft, Energie
 * Basilius-Skala
 * Kritische Essenz
+* Messmethoden für Magie
