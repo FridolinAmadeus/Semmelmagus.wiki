@@ -12,3 +12,4 @@
 * Kritische Essenz
 * Messmethoden für Magie
 * Magische Feldstärke, Magische Flussdichte, Magische Permeabilität
+* Etheranol?
