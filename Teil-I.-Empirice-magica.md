@@ -16,4 +16,4 @@
 
 To Do Liste
 * Motivation
-* 
+* Feldpotential?
