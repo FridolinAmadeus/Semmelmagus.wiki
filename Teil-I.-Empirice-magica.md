@@ -13,6 +13,7 @@
 * Messmethoden für Magie
 * Magische Feldstärke, Magische Flussdichte, Magische Permeabilität
 * Etheranol?
+
 To Do Liste
 * Motivation
 * 
