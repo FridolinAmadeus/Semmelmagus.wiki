@@ -11,3 +11,5 @@
 * Green-Funktion -> Elfenmagie
 * Elementarteilchen der Magie
 * Verknüpfung von Magiepermittivität mit Rohal-Negentropie (Bsp. Kristalle)
+* Das Kaltental-Paradox: Die Veränderung eines magischen
+Phänomens durch die Analyse desselben
