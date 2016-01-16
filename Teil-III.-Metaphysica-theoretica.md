@@ -10,3 +10,4 @@
 * Linsenräume -> Kristallomantie
 * Green-Funktion -> Elfenmagie
 * Elementarteilchen der Magie
+* Verknüpfung von Magiepermittivität mit Rohal-Negentropie (Bsp. Kristalle)
