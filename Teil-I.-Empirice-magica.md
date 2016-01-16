@@ -13,6 +13,7 @@
 * Messmethoden für Magie
 * Magische Feldstärke, Magische Flussdichte, Magische Permeabilität
 * Etheranol?
+* Detektion von astralen Elementarteilchen mittels (modifiziertem) Odem Arcanum
 
 To Do Liste
 * Motivation
