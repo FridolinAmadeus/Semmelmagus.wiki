@@ -8,8 +8,8 @@
 * Sphärologie, Quellen der Magie
 * Chaos, Unordnung, Entropie & Magieresistenz
 * Astrale Kraft, Energie
-* Basilius-Skala
-* Okharum-Skala
+* Basilius-Skala (Stärke der magischen Kraft)
+* Okharum-Skala (Astralintensität eines Artefakts)
 * Kritische Essenz
 * Messmethoden für Magie
 * Magische Feldstärke, Magische Flussdichte, Magische Permeabilität
