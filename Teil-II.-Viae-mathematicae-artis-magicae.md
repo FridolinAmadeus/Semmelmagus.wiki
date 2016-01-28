@@ -5,3 +5,4 @@
 * Semmelmagus'sche Kästchen
 * Linsen- und Kristallräume
 * Zaubermatrix-LAAG
+* Semmelprodukt
