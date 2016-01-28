@@ -9,6 +9,7 @@
 * Chaos, Unordnung, Entropie & Magieresistenz
 * Astrale Kraft, Energie
 * Basilius-Skala
+* Okharum-Skala
 * Kritische Essenz
 * Messmethoden für Magie
 * Magische Feldstärke, Magische Flussdichte, Magische Permeabilität
